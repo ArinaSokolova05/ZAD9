@@ -97,6 +97,12 @@ namespace ZAD8
             darkModeCheckBox.Size = new Size(120, 30);
             darkModeCheckBox.CheckedChanged += DarkModeCheckBox_CheckedChanged;
 
+            Button testButton = new Button();
+            testButton.Text = "Тест";
+            testButton.Location = new Point(320, 160);
+            testButton.Size = new Size(70, 40);
+            testButton.Click += TestButton_Click;
+            this.Controls.Add(testButton);
 
             this.Controls.Add(titleLabel);
             this.Controls.Add(firstNumberLabel);
@@ -116,7 +122,10 @@ namespace ZAD8
         {
 
         }
-
+        private void TestButton_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show("Работает в новой ветке!");
+        }
         private void CalculateButton_Click(object sender, EventArgs e)
         {
             try
